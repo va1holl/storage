@@ -1,0 +1,143 @@
+.cart-page {
+  padding: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.back-link {
+  color: #2196F3;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 50px;
+}
+
+.empty-cart p {
+  font-size: 18px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.shop-link {
+  background: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  background: #333;
+  padding: 15px 20px;
+  border-radius: 10px;
+  gap: 20px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  color: #fff;
+}
+
+.item-price {
+  margin: 0;
+  color: #888;
+}
+
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-controls button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: #555;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.item-controls button:hover {
+  background: #666;
+}
+
+.quantity {
+  font-size: 16px;
+  min-width: 30px;
+  text-align: center;
+}
+
+.item-total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4CAF50;
+  min-width: 80px;
+  text-align: right;
+}
+
+.remove-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.remove-btn:hover {
+  background: #d32f2f;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  padding: 20px;
+  background: #333;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.total-price {
+  font-weight: bold;
+  color: #4CAF50;
+  font-size: 24px;
+}
